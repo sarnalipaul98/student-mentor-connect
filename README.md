@@ -151,9 +151,25 @@ The profiles table stores user information and roles.
 
 [View ER Diagram](docs/er-diagram.md)
 
-### 10. Author
 
-**Sarnali Paul**
+## 🔗 Project Links
+### 🌐 Live Deployment
+- **Frontend (Vercel):** https://student-mentor-connect-kappa.vercel.app
+- **Backend (Render):** https://student-mentor-connect.onrender.com
 
-Project: MentorConnect  
-Title: Real-Time 1-on-1 Mentor–Student Collaboration Platform
+### 💻 GitHub Repositories
+- **Main Repository:** https://github.com/sarnalipaul98/student-mentor-connect
+- **Frontend Source Code:** https://github.com/sarnalipaul98/student-mentor-connect/tree/main/client
+- **Backend Source Code:** https://github.com/sarnalipaul98/student-mentor-connect/tree/main/server
+
+### 🛠️ Technologies Used
+
+- Frontend: Next.js, React, TypeScript, Tailwind CSS
+- Backend: Node.js, Express.js
+- Database & Authentication: Supabase
+- Real-time Communication: Socket.IO
+- Video Calling: WebRTC
+- Code Editor: Monaco Editor
+- Deployment: Vercel and Render
+
+
