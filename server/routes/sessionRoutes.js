@@ -63,7 +63,7 @@ router.post("/create", authMiddleware, async (req, res) => {
       success: true,
       message: "Session created successfully",
       session,
-      joinLink: `http://localhost:3000/join-session/${sessionCode}`,
+      joinLink: `${process.env.FRONTEND_URL || "http://localhost:3000"}/join-session/${sessionCode}`,
     });
 
   } catch (error) {
