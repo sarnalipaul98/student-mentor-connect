@@ -28,6 +28,7 @@ const allowedOrigins = [
   "http://localhost:3000",
   "https://student-mentor-connect-m43cvxsq0-sarnali.vercel.app",
   "https://student-mentor-connect-kappa.vercel.app",
+  "https://student-mentor-connect-rn7emm06v-sarnali.vercel.app",
   process.env.FRONTEND_URL
 ].filter(Boolean);
 
