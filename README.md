@@ -136,6 +136,20 @@ The project follows a client-server architecture.
 MentorConnect aims to make online technical mentorship more interactive, collaborative and accessible. By integrating authentication, private sessions, real-time communication and collaborative coding into one platform, it provides a convenient environment for students to learn directly from mentors.
 
 The project demonstrates the practical use of modern web technologies to solve real-world problems in online education and technical collaboration.
+## System Architecture
+
+The system uses Next.js for the frontend, Express.js for
+the backend, Supabase for authentication and database
+management, and Socket.IO for real-time communication.
+
+[View Architecture Design](docs/architecture.md)
+
+## Database Design
+
+The database uses PostgreSQL through Supabase.
+The profiles table stores user information and roles.
+
+[View ER Diagram](docs/er-diagram.md)
 
 ### 10. Author
 
