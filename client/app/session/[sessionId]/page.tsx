@@ -471,8 +471,8 @@ const userRole = profile?.role || "student";
 setIsMentor(userRole === "mentor");
 isMentorRef.current = userRole === "mentor";
 
-      const socket = io(
-  `${process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000"}/api/protected`,
+     const socket = io(
+  process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000",
   {
     auth: {
       accessToken: data.session.access_token,
